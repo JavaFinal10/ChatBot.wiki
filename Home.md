@@ -1,0 +1,2 @@
+Welcome to the ChatBot wiki!
+5/1 - Late to start, but the program is currently in the early stages of development. Morgan has greetings, jokes, compliments, and random facts, as well as a game to play. 
