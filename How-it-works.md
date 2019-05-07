@@ -1,0 +1,1 @@
+Morgan has several commands that the you can use to communicate with Morgan. Through theses commands Morgan can tell jokes, play games and talk about normal conversation topics like the weather around you or even your favorite foods.
