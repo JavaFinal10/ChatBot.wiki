@@ -6,3 +6,4 @@ ChatBot is exactly as it says: it is a bot to chat with. This bot's name is Morg
 
 5/3 - Morgan is around 80% done. Morgan's jokes, compliments, and facts are for the most part complete. You can now ask what Morgan wants to talk about and then chat about everyday topics like the weather, and your favorite food, or even play games with Morgan.
 
+5/6 - Morgan is 100% finished by now. Morgan is now ready for you to sit down and have full conversations with. You can choose from one of Morgan's topics and chat with Morgan or even tell jokes and play games. All in all this finished version of Morgan is a great friend to chat with.  
